@@ -1,0 +1,31 @@
+{
+  "styles": [
+    {
+      "styleId": 1,
+      "prompts": [
+        "tiny traditional swallow with sparkles",
+        "classic dagger wrapped in rose stem",
+        "vintage lighthouse with waves"
+      ],
+      "colorStyles": [0, 1],
+      "sizes": ["small", "medium"],
+      "aspectRatios": [1, 1.5, 0.6666666667]
+    },
+    {
+      "styleId": 18,
+      "prompts": [
+        "ornate fox portrait with peonies",
+        "baroque raven with key",
+        "decorative crowned heart"
+      ],
+      "colorStyles": [0, 1],
+      "sizes": ["small", "medium", "large"],
+      "aspectRatios": [1, 1.5, 0.6666666667]
+    }
+  ],
+  "numberOfImages": 1,
+  "shareWithCommunity": true,
+  "delayBetweenRequests": 2000,
+  "outputDir": "./bulk-generation-output"
+}
+
